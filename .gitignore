@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+eda_env/
+venv/
+.env
+.ipynb_checkpoints/
